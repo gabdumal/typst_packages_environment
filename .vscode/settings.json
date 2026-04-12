@@ -2,16 +2,6 @@
   "[typst]": {
     "editor.defaultFormatter": "myriad-dreamin.tinymist"
   },
-  "chat.tools.terminal.autoApprove": {
-    "/^python3 /workspace/scripts/gen_prose_csl\\.py$/": {
-      "approve": true,
-      "matchCommandLine": true
-    },
-    "/^python3 scripts/gen_prose_csl\\.py$/": {
-      "approve": true,
-      "matchCommandLine": true
-    }
-  },
   "cSpell.words": [
     "abnt",
     "abntex",

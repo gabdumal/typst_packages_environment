@@ -33,7 +33,7 @@
     }
   },
   "dockerComposeFile": "../compose.yml",
-  "name": "typst_environment",
+  "name": "typst_packages_environment",
   "remoteUser": "root",
   "service": "dev_environment",
   "workspaceFolder": "/workspace"
