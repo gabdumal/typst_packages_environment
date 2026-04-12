@@ -1,4 +1,3 @@
-[submodule "packages"]
-	path = packages
+[submodule "typst_packages"]
+	path = typst_packages
 	url = git@github.com:gabdumal/typst_packages.git
-	sparse = true
