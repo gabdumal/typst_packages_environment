@@ -26,3 +26,19 @@ git submodule add git@github.com:gabdumal/typst_packages.git typst_packages
 ```bash
 git submodule update --init --recursive
 ```
+
+## Link package to typst registry
+
+```bash
+mkdir -p ~/.local/share/typst/packages/preview
+ln -s /workspace/typst_packages/packages/preview/quati-abnt ~/.local/share/typst/packages/preview/quati-abnt
+```
+
+## Prevent changes to the Typst Packages repository root
+
+```bash
+cd typst_packages
+git update-index --assume-unchanged README.md
+git update-index --assume-unchanged LICENSE
+git update-index --assume-unchanged .gitignore
+```
