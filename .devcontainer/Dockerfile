@@ -13,6 +13,11 @@ RUN dnf install -y \
     libatomic \
     openssl-devel
 
+# Install GitHub CLI
+RUN dnf install -y dnf5-plugins
+RUN dnf config-manager addrepo --from-repofile=https://cli.github.com/packages/rpm/gh-cli.repo
+RUN dnf install -y gh --repo gh-cli
+
 # Install project dependencies
 RUN dnf install -y \
     liberation-fonts \
